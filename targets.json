@@ -962,6 +962,20 @@
             }
         }
     },
+    "coalas": {
+        "name": "COALAS",
+        "tx_900": {
+            "45tx_nmn": {
+                "product_name": "COALAS 45TX.NMN",
+                "lua_name": "coalas::45TX.NMN",
+                "layout_file": "COALAS 45TX.NMN.json",
+                "upload_methods": ["uart", "wifi"],
+                "min_version": "3.5.0",
+                "platform": "esp32",
+                "firmware": "Unified_ESP32_900_TX"
+            }
+        }
+    },    
     "corewing": {
         "name": "CoreWing",
         "tx_2400": {
