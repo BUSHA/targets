@@ -4673,7 +4673,16 @@
                 "min_version": "3.4.0",
                 "platform": "esp32",
                 "firmware": "Unified_ESP32_LR1121_RX"
-            }
+            },
+            "rub_bumer_den": {
+                "product_name": "Rub_Bumer_den",
+                "lua_name": "Rub_Bumer_den",
+                "layout_file": "Rub_Bumer_den.json",
+                "upload_methods": ["uart", "wifi", "betaflight"],
+                "min_version": "3.4.0",
+                "platform": "esp32",
+                "firmware": "Unified_ESP32_LR1121_RX"
+            }            
         },
         "tx_900": {
             "tx433": {
